@@ -1,6 +1,6 @@
 # Modern
 
-A modern way to repurpose a Valve Steam Link: Debian 13 (Trixie) with Linux 7.3.1, booted from a USB drive, ready to use as a Docker host. With the rising cost of Raspberry Pi solutions, the Steam Link presents an opportunity to be repurposed as an inexpensive, very low-power server. Alternative projects are available, but the primary goal of this project is to provide the most vanilla Debian experience possible, closely replicating a standard Debian installation while maintaining up-to-date packages and software versions for security purposes.
+A modern way to repurpose a Valve Steam Link: Debian 13 (Trixie) with Linux 7.3.1 win included serial USB support, booted from a USB drive, ready to use as a Docker host. With the rising cost of Raspberry Pi solutions, the Steam Link presents an opportunity to be repurposed as an inexpensive, very low-power server. Alternative projects are available, but the primary goal of this project is to provide the most vanilla Debian experience possible, closely replicating a standard Debian installation while maintaining up-to-date packages and software versions for security purposes.
 
 ## How to use
 
